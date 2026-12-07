@@ -7,10 +7,10 @@
 # Anything loaded from another site (a logo, background, or link URL) must be
 # in your Meraki walled garden, or guests can't open it before they connect.
 
-name: Your Organization
-title: Guest Wi-Fi
-logo:                        # optional: a URL, or a path from the project root like public/logo.png
-color: "#1d4ed8"             # buttons, links, and the checkbox
-background:                  # optional: a URL, or a path from the project root like public/background.jpg
+name: Northwind Coffee
+title: Free Wi-Fi
+logo: public/logo.png        # optional: a URL, or a path from the project root like public/logo.png
+color: "#0f766e"             # buttons, links, and the checkbox
+background: public/background.jpg  # optional: a URL, or a path from the project root like public/background.jpg
 terms: public/terms.html     # a URL, or a path from the project root
 privacy: public/privacy.html # a URL, or a path from the project root
